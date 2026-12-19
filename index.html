@@ -54,7 +54,7 @@ function rotate(){
  photos[n].classList.add('on')
  q('#count').textContent=String(n+1).padStart(2,'0')
  q('.track div').style.transform='translateX('+100*n+'%)'
- },4500)
+ },2500)
 }
 play.onclick=()=>{paused=!paused;rotate()}
 document.addEventListener('visibilitychange',rotate)
